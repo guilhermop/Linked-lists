@@ -1,0 +1,9 @@
+{
+  "name": "linked-list",
+  "version": "1.0.0",
+  "description": "Linked List - The Odin Project",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js"
+  }
+}
